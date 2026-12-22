@@ -1,0 +1,8 @@
+print "HELLO WORLD"
+int a = 67
+if a > 10
+    print "GOOD"
+elif a > 5
+    print "WHAT?"
+else
+    print "ERROR"
